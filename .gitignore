@@ -267,3 +267,6 @@ data/
 # Copies the notebooks download when data/ is absent
 /*.csv
 /variant_lookup.json
+
+# The course guide notebook: kept locally, not part of my submission
+/00_start_here.ipynb
