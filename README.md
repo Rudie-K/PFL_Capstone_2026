@@ -13,8 +13,22 @@ if so, in which direction?**
 
 ## Answer
 
-*To be added when Notebook 02 is finished: the direction, the size of the
-difference, the p-value, and what it means.*
+RPS27L is about 30% lower in TP53-mutant than in TP53 wild-type stomach adenocarcinomas\
+(median difference -0.52 log2 TPM, 95% interval -0.73 to -0.39;\
+Mann-Whitney p = 6.6e-16; 200 vs 210 tumours),\
+so it behaves like a p53 target that falls when p53 is lost,\
+even though tumours as a whole do not differ from normal stomach.
+
+![RPS27L in STAD: normal tissue and tumours by TP53 status](results/RPS27L_STAD_comparison.png)
+
+| Comparison | Samples | Median difference (log2 TPM) | 95% interval | p |
+|---|---|---|---|---|
+| Tumour vs normal | 414 vs 174 | +0.03 | -0.06 to 0.14 | 0.26 |
+| TP53 mutant vs wild-type | 200 vs 210 | -0.52 | -0.73 to -0.39 | 6.6e-16 |
+
+Differences are between group medians; p-values are from two-sided
+Mann-Whitney U tests; intervals are 95% bootstrap intervals (Lab 8, notebook 3).
+RPS27L is a known direct p53 target (He and Sun, *Oncogene* 2007).
 
 ## How to run the notebooks
 
@@ -45,7 +59,7 @@ its `data/` folder into this one and the notebooks run offline.
 01_cohort_table.ipynb    cleans the raw patient export and builds Table 1
 02_p53_analysis.ipynb    the analysis, the figure and the one-sentence answer
 03_extension.ipynb       the optional extension
-results/                 saved figures
+results/                 the saved figure, shown above
 pyproject.toml, uv.lock  the Python environment, so it can be rebuilt exactly
 .vscode/                 editor settings (format-on-save off, to protect the check cells)
 ```
@@ -65,6 +79,7 @@ compared.
 | 02 | `expression_landscape` | 7 of 7 pass | 4 of 4 pass |
 | 02 | `compare_groups` | 7 of 7 pass | 6 of 6 pass |
 | 02 | `plot_comparison` | 6 of 6 pass | 4 of 4 pass |
+| 02 | `run_analysis` | 6 of 6 pass | 6 of 6 pass |
 
 ## Data and credits
 
