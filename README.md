@@ -64,6 +64,7 @@ compared.
 | 01 | `describe_cohort` | 5 of 5 pass | 5 of 5 pass |
 | 02 | `expression_landscape` | 7 of 7 pass | 4 of 4 pass |
 | 02 | `compare_groups` | 7 of 7 pass | 6 of 6 pass |
+| 02 | `plot_comparison` | 6 of 6 pass | 4 of 4 pass |
 
 ## Data and credits
 
