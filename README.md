@@ -36,8 +36,8 @@ You need Python 3.12 and [uv](https://docs.astral.sh/uv/). The exact
 package versions are pinned in `uv.lock`.
 
 ```bash
-git clone https://github.com/Rudie-K/tcga-capstone-2026-main.git
-cd tcga-capstone-2026-main
+git clone https://github.com/Rudie-K/PFL_Capstone_2026.git
+cd PFL_Capstone_2026
 uv sync
 code .
 ```
