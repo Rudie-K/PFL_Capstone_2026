@@ -80,10 +80,10 @@ pyproject.toml, uv.lock  the Python environment, so it can be rebuilt exactly
 Every required function has a course check cell, which runs it on a worked
 example with known answers (CDKN1A in breast cancer). Below each one I added
 checks of my own on my STAD data. Every notebook is run twice before each
-commit, in VS Code and in a separate clean environment, and the outputs are
+commit, in VS Code and in a separate environment in Google Colab and the outputs are
 compared.
 
-| Notebook | Function | Course checks | My checks |
+| Notebook | Function | VSCode | Colab |
 |---|---|---|---|
 | 01 | `load_and_clean` | 9 of 9 pass | 7 of 7 pass |
 | 01 | `describe_cohort` | 5 of 5 pass | 5 of 5 pass |
