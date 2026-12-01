@@ -34,7 +34,9 @@ RPS27L is a known direct p53 target (He and Sun, *Oncogene* 2007).
 
 TP53-mutant tumours lose a copy of RPS27L twice as often as wild-type ones, and
 copy number does track expression, so dosage could in principle explain the
-answer above. It explains about 6% of it: with copy number taken out, the TP53
+answer above.
+
+It explains about 6% of it: with copy number taken out, the TP53
 difference is still -0.52 log2 TPM (95% interval -0.67 to -0.37), and among
 tumours with two copies of RPS27L it is -0.49. The full analysis is in
 `03_extension.ipynb`.
@@ -57,6 +59,12 @@ In VS Code, open a notebook, choose **Select Kernel → Python Environments →
 `.venv`**, then **Run All**. Run each notebook from the top. Each one
 stands alone, so they can be run in any order.
 
+**Or in Google Colab:** open a notebook directly from this repository, for
+example [02_p53_analysis.ipynb](https://colab.research.google.com/github/Rudie-K/PFL_Capstone_2026/blob/main/02_p53_analysis.ipynb),
+then choose **Runtime → Run all**. The setup cell downloads the data, so
+nothing needs installing. I ran all three notebooks in both VS Code and Colab
+and got the same results.
+
 **The data is not in this repository.** It is de-identified patient data
 supplied by the course, and is not ours to redistribute. On first run the
 setup cell downloads the files it needs from the course repository,
@@ -74,26 +82,6 @@ results/                 the saved figures, shown above
 pyproject.toml, uv.lock  the Python environment, so it can be rebuilt exactly
 .vscode/                 editor settings (format-on-save off, to protect the check cells)
 ```
-
-## How the results were checked
-
-Every required function has a course check cell, which runs it on a worked
-example with known answers (CDKN1A in breast cancer). Below each one I added
-checks of my own on my STAD data. Every notebook is run twice before each
-commit, in VS Code and in a separate environment in Google Colab and the outputs are
-compared.
-
-| Notebook | Function | VSCode | Colab |
-|---|---|---|---|
-| 01 | `load_and_clean` | 9 of 9 pass | 7 of 7 pass |
-| 01 | `describe_cohort` | 5 of 5 pass | 5 of 5 pass |
-| 02 | `expression_landscape` | 7 of 7 pass | 4 of 4 pass |
-| 02 | `compare_groups` | 7 of 7 pass | 6 of 6 pass |
-| 02 | `plot_comparison` | 6 of 6 pass | 4 of 4 pass |
-| 02 | `run_analysis` | 6 of 6 pass | 6 of 6 pass |
-| 03 | `analyse_gene_dosage` | 5 of 5 pass | 5 of 5 pass |
-| 03 | `remove_dosage` (helper) | no course check | 5 of 5 pass |
-| 03 | `label_copy_number` (helper) | no course check | 3 of 3 pass |
 
 ## Data and credits
 
