@@ -30,6 +30,17 @@ Differences are between group medians; p-values are from two-sided
 Mann-Whitney U tests; intervals are 95% bootstrap intervals (Lab 8, notebook 3).
 RPS27L is a known direct p53 target (He and Sun, *Oncogene* 2007).
 
+## Extension: is it really p53, or just gene dosage?
+
+TP53-mutant tumours lose a copy of RPS27L twice as often as wild-type ones, and
+copy number does track expression, so dosage could in principle explain the
+answer above. It explains about 6% of it: with copy number taken out, the TP53
+difference is still -0.52 log2 TPM (95% interval -0.67 to -0.37), and among
+tumours with two copies of RPS27L it is -0.49. The full analysis is in
+`03_extension.ipynb`.
+
+![RPS27L expression against copy number, and by TP53 status within copy-number classes](results/RPS27L_STAD_dosage.png)
+
 ## How to run the notebooks
 
 You need Python 3.12 and [uv](https://docs.astral.sh/uv/). The exact
@@ -58,8 +69,8 @@ its `data/` folder into this one and the notebooks run offline.
 ```
 01_cohort_table.ipynb    cleans the raw patient export and builds Table 1
 02_p53_analysis.ipynb    the analysis, the figure and the one-sentence answer
-03_extension.ipynb       the optional extension
-results/                 the saved figure, shown above
+03_extension.ipynb       the extension: is it p53, or gene dosage? (Option B)
+results/                 the saved figures, shown above
 pyproject.toml, uv.lock  the Python environment, so it can be rebuilt exactly
 .vscode/                 editor settings (format-on-save off, to protect the check cells)
 ```
@@ -80,6 +91,9 @@ compared.
 | 02 | `compare_groups` | 7 of 7 pass | 6 of 6 pass |
 | 02 | `plot_comparison` | 6 of 6 pass | 4 of 4 pass |
 | 02 | `run_analysis` | 6 of 6 pass | 6 of 6 pass |
+| 03 | `analyse_gene_dosage` | 5 of 5 pass | 5 of 5 pass |
+| 03 | `remove_dosage` (helper) | no course check | 5 of 5 pass |
+| 03 | `label_copy_number` (helper) | no course check | 3 of 3 pass |
 
 ## Data and credits
 
