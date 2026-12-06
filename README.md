@@ -117,6 +117,3 @@ Processing and access, as cited by the course:
 
 The notebook templates, check cells and data preparation are by the course
 team ([HocheggerLab/tcga-capstone-2026](https://github.com/HocheggerLab/tcga-capstone-2026)).
-The mess in the Notebook 01 patient export (mixed capitalisation, duplicate
-rows, several spellings of "missing") was added by them on purpose; the
-underlying values are real.
