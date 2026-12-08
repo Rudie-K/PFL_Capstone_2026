@@ -85,6 +85,34 @@ pyproject.toml, uv.lock  the Python environment, so it can be rebuilt exactly
 .vscode/                 editor settings (format-on-save off, to protect the check cells)
 ```
 
+## Code design
+
+- **Missing values first:** `load_and_clean` reads the sample code as text, so
+  "01" keeps its leading zero, and turns every spelling of "missing" into NaN
+  before anything becomes a number.
+- **Unknown is not wild-type:** `compare_groups` drops tumours with no TP53
+  status before splitting the groups, so they cannot be counted as wild-type.
+- **Medians, not means:** samples with zero expression sit at a floor (log2 of
+  0.001), which would drag a mean. I compare medians with a Mann-Whitney test,
+  which does not assume normal data.
+- **Same interval every run:** the bootstrap is seeded, so the 95% interval does
+  not shift between runs.
+- **Two ways to remove dosage:** the extension subtracts a fitted copy-number
+  line, then separately compares groups within copy-number classes, which needs
+  no straight-line assumption. Both give about -0.5.
+
+## Testing
+
+- **Unknown status:** my check confirms the 4 STAD tumours with unknown TP53
+  status are left out of the comparison.
+- **Symmetry:** swapping the two groups must flip the sign of the difference and
+  leave p unchanged.
+- **Class edges:** copy numbers of exactly -0.1 and 0.1 must count as two copies,
+  and -0.11 and 0.11 must not. An off-by-one mistake would hide there.
+- **A known answer:** on a table where expression is exactly 1 + 2 x copy number,
+  `remove_dosage` must find that line, leave every residual at 0, and not change
+  the original table.
+
 ## Data and credits
 
 The data is real and de-identified. The barcodes are public pseudonyms, not
