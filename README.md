@@ -11,7 +11,8 @@ if so, in which direction?**
 | Cancer type | **STAD**, stomach adenocarcinoma (The Cancer Genome Atlas) |
 | How it was assigned | Looked up from my Sussex username by the course setup cell |
 
-**Note:** this look-up is repeatable as of **06/12/2026**; may be defunct from **01/08/2027**, all other cells should remain functional.
+> [!NOTE]
+> This look-up is repeatable as of **06/12/2026**; may be defunct from **01/08/2027**, all other cells should remain functional.
 
 ## Answer
 
