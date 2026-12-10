@@ -62,11 +62,13 @@ In VS Code, open a notebook, choose **Select Kernel → Python Environments →
 `.venv`**, then **Run All**. Run each notebook from the top. Each one
 stands alone, so they can be run in any order.
 
-**Or in Google Colab:** open a notebook directly from this repository, for
-example [02_p53_analysis.ipynb](https://colab.research.google.com/github/Rudie-K/PFL_Capstone_2026/blob/main/02_p53_analysis.ipynb),
-then choose **Runtime → Run all**. The setup cell downloads the data, so
-nothing needs installing. I ran all three notebooks in both VS Code and Colab
-and got the same results.
+**Or in Google Colab**, with nothing to install: open a notebook below, then
+choose **Runtime → Run all**. The setup cell downloads the data it needs. I ran
+all three notebooks in both VS Code and Colab and got the same results.
+
+- [01_cohort_table.ipynb](https://colab.research.google.com/github/Rudie-K/PFL_Capstone_2026/blob/main/01_cohort_table.ipynb): the cohort and Table 1
+- [02_p53_analysis.ipynb](https://colab.research.google.com/github/Rudie-K/PFL_Capstone_2026/blob/main/02_p53_analysis.ipynb): the analysis and the answer
+- [03_extension.ipynb](https://colab.research.google.com/github/Rudie-K/PFL_Capstone_2026/blob/main/03_extension.ipynb): the gene dosage extension
 
 **The data is not in this repository.** It is de-identified patient data
 supplied by the course, and is not ours to redistribute. On first run the
